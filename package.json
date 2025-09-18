@@ -1,0 +1,27 @@
+{
+  "name": "learn-queue",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/samyak-16/Learn-Queue#readme",
+  "bugs": {
+    "url": "https://github.com/samyak-16/Learn-Queue/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samyak-16/Learn-Queue.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bullmq": "^5.58.5",
+    "express": "^5.1.0",
+    "ioredis": "^5.7.0",
+    "zod": "^4.1.9"
+  }
+}
